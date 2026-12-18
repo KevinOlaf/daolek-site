@@ -11,8 +11,13 @@ title: Support — เดาเลข (Daolek)
 ## คำถามที่พบบ่อย
 
 **ผลงวดล่าสุดยังไม่อยู่ในแอป**
-คลังงวดมากับแอป แอปไม่ได้ดึงผลจากเน็ต เมนูตลาด → นำเข้าคลังงวด
-ใช้เพิ่มไฟล์คลังงวด (.json) ของตลาดนั้นได้
+
+- เวอร์ชัน 1.0.1 ขึ้นไป แอปดึงผลใหม่ให้เองเมื่อเปิดแอป สำหรับสลากไทยทุกตลาดและหวยฮานอย
+  ถ้ายังไม่ขึ้น ให้ดึงหน้าจอลงในแท็บงวด ผลจะขึ้นเมื่อประกาศครบทุกรางวัลแล้ว
+- หวยลาว ຫວຍລາສີ หวยเวียดนามกลาง และหวยเวียดนามใต้ ยังดึงผลใหม่เองไม่ได้
+- เวอร์ชัน 1.0 ไม่ดึงผลจากเน็ต ให้อัปเดตแอปเป็นเวอร์ชันล่าสุด
+
+ทุกตลาดเพิ่มไฟล์คลังงวด (.json) เองได้ที่เมนูตลาด → นำเข้าคลังงวด
 
 **ซื้อปิดโฆษณาแล้ว เปลี่ยนเครื่อง**
 ตั้งค่า → คืนค่าการซื้อ ใช้ Apple ID เดิม
@@ -30,11 +35,15 @@ title: Support — เดาเลข (Daolek)
 # Support — Daolek
 
 Daolek is a number guesser and result checker that works from draw archives
-bundled with the app. It sells no tickets, takes no bets, pays nothing out and
+kept on your device. It sells no tickets, takes no bets, pays nothing out and
 predicts nothing.
 
-- **Latest draw missing:** the app does not fetch results. Use ตลาด →
-  นำเข้าคลังงวด to import a newer archive file (.json) for that market.
+- **Latest draw missing:** from version 1.0.1 the app downloads new results
+  when you open it, for the Thai markets and Hanoi. If one is missing, pull
+  down in the งวด tab; a draw appears once every prize is announced. Lao and
+  central and southern Vietnam cannot update themselves yet, and version 1.0
+  does not download results at all. For any market you can import a newer
+  archive file (.json) with ตลาด → นำเข้าคลังงวด.
 - **Remove Ads on a new device:** ตั้งค่า → คืนค่าการซื้อ, with the same Apple ID.
 - **Your ดวง details:** stored on the device only. See the
   [privacy policy](privacy).

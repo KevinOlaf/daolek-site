@@ -71,9 +71,9 @@ to them there is up to whoever runs the server:
 ## Children
 
 เดาเลข is a lottery-result simulation. It is not directed at children
-and is not intended for anyone under 17.
+and is not intended for anyone under 18.
 
-Advertising is not requested as child-directed. If you are under 17, do
+Advertising is not requested as child-directed. If you are under 18, do
 not use the app. If you are a parent or guardian and believe a child
 has used it, delete the app from that device.
 
