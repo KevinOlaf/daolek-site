@@ -4,9 +4,10 @@ title: Privacy policy — เดาเลข (Daolek)
 
 # Privacy policy — เดาเลข (Daolek)
 
-Effective date: 27 November 2026.
+Effective date: 18 December 2026.
 
-This describes what the iOS app does today. It is not a description of
+This describes what the iOS app does. Where something starts with a later
+version, the text names that version. It is not a description of
 what Google or Apple do with data they receive; their own policies are
 linked below.
 
@@ -15,7 +16,9 @@ linked below.
 Nothing the app stores leaves the device.
 
 The app does not send your data anywhere. Draw archives, the birth-place
-list, and ranking tables ship inside the app. There is no account.
+list, and ranking tables ship inside the app. From version 1.0.1 the app
+also downloads newer draw results and keeps them on the device; see
+[Draw results](#draw-results). There is no account.
 
 What you type for ดวง stays on this install:
 
@@ -38,12 +41,32 @@ You can read and change the ดวง fields in the app (ดวง). You can rea
 and remove kept ใบ in เดา and ตรวจ.
 
 Deleting the app deletes everything it stored on that device: the ดวง
-profile, the ใบ wallet, the remembered market and กอง, the ads-off
-flag, and the last-interstitial time. There is no server copy to erase,
-because none was sent.
+profile, the ใบ wallet, downloaded draw results, the remembered market
+and กอง, the ads-off flag, and the last-interstitial time. There is no
+server copy to erase, because none was sent.
 
 There is no account and no export of that data from a server. What you
 can access is what you can see on the device.
+
+## Draw results
+
+From version 1.0.1 the app downloads new results when you open it, return
+to it, change ตลาด, or pull to refresh. Buying ปิดโฆษณา does not change
+this. It reads them from:
+
+- `www.glo.or.th`, the Government Lottery Office, for the Thai markets
+- `raw.githubusercontent.com`, run by GitHub, for หวยฮานอย
+
+The app asks only for results: a draw date, or the newest part of a
+results file. It sends no ดวง details, no kept ใบ, no advertising
+identifier and no account, and it keeps no cookies from these servers.
+
+As with any internet request, the server receives your IP address and
+basic technical details such as the app's name and version. What happens
+to them there is up to whoever runs the server:
+
+- [Government Lottery Office](https://www.glo.or.th/)
+- [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
 
 ## Children
 
@@ -63,9 +86,7 @@ Google’s ads SDK. No ad is requested until that sequence finishes.
 The SDK — not the app — then collects advertising identifiers and
 device data in order to show a banner and, on some board changes, a
 full-screen ad. The app declares fifty ad-network identifiers Apple
-requires for that, and names two tracking domains:
-`googleads.g.doubleclick.net` and `pagead2.googlesyndication.com`.
-Device ID is declared for third-party advertising.
+requires for that. Device ID is declared for third-party advertising.
 
 Google may process that data on servers outside the country you are in.
 
